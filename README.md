@@ -1,6 +1,17 @@
-# 🌦️ Flask Weather App
 
-A simple, lightweight web application built with Flask that lets users look up the current weather for any city using the [Weatherstack API](https://weatherstack.com/). The app features a clean, responsive UI styled with Bootstrap 5.
+<table>
+  <tr>
+    <td width="60%">
+      <h1>🌦️ Flask Weather App</h1>
+      <p>A simple, lightweight web application built with Flask that lets users look up the current weather for any city using the <a href="https://weatherstack.com/">Weatherstack API</a>. The app features a clean, responsive UI styled with Bootstrap 5</p>
+    </td>
+    <td width="40%" align="center">
+<img width="477" height="586" alt="Screenshot from 2026-06-30 17-38-43" src="https://github.com/user-attachments/assets/4465c537-7509-4360-8865-826d74a36af3" />    </td>
+  </tr>
+</table>
+
+
+
 
 ## Features
 
