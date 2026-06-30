@@ -1,0 +1,6 @@
+# Sensitive configuration data
+.env
+
+# Python caching files
+__pycache__/
+*.pyc
